@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import './App.css';
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://todoproject-mvcl.onrender.com";
 
 function App() {
   const [description, setDescription] = useState('');
